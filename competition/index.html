@@ -43,6 +43,9 @@ description: THETA Lab 竞赛招募 — 人工智能安全大赛、无人智能�
         {% if comp.url %}
         <a href="{{ comp.url }}" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn-outline">🔗 官网链接</a>
         {% endif %}
+        {% if comp.recap %}
+        <a href="{{ comp.recap }}" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn-outline">📰 赛事回顾</a>
+        {% endif %}
         {% if comp.contact %}
         <a href="mailto:niuwj@bjtu.edu.cn" class="comp-btn comp-btn-primary">✉️ 联系牛老师报名</a>
         {% endif %}
