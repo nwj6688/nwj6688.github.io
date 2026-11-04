@@ -2226,6 +2226,74 @@ a.paper-link:hover {
   }
 }
 
+/* --- 新闻详情页 --- */
+.news-article {
+  max-width: 860px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--text-primary);
+}
+
+.news-article .news-back {
+  margin: 0 0 20px;
+  font-size: 14px;
+}
+
+.news-article .news-back a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.news-article .news-back a:hover {
+  text-decoration: underline;
+}
+
+.news-article p {
+  margin: 0 0 18px;
+  text-align: justify;
+}
+
+.news-article h2 {
+  margin: 36px 0 16px;
+  padding-left: 12px;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: var(--primary);
+  border-left: 4px solid var(--primary);
+}
+
+.news-article figure {
+  margin: 26px 0;
+}
+
+.news-article figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.news-article figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .news-article {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .news-article h2 {
+    font-size: 1.1rem;
+  }
+}
+
 /* --- 打印样式 --- */
 @media print {
   #header, #footer, .giscus {
