@@ -1,4 +1,14 @@
 
+- date: 2026-11-05
+  title: 交流！牛温佳教授访问广东利通科技投资有限公司参加项目启动和研讨会
+  images:
+    - /images/news/gz-litong-visit-01.jpg
+    - /images/news/gz-litong-visit-02.jpg
+    - /images/news/gz-litong-visit-03.jpg
+  summary: >-
+    牛温佳教授赴广东利通科技投资有限公司参加项目启动会暨研讨会，
+    双方围绕智能交通与数据安全方向开展交流，推进产学研合作。
+
 - date: 2026-10-11
   title: "聚焦自动驾驶安全前沿  在院士点评中锤炼科研思维——方班第161期示范研讨开放现场课学习纪实"
   images:
@@ -23,6 +33,7 @@
     并与联想集团、湖南紫荆半导体、中汽智能科技、吉利汽车研究院、沈阳美行科技等企业代表共同启动发布仪式；
     开幕式上，牛温佳教授获颁“济阳区双招双引大使”聘书。
   external_url: https://mp.weixin.qq.com/s/AvB36xcrCY3GyCaFvtmKqA
+
 - date: 2026-08-13
   title: 喜报！北京交通大学THETA实验室联合百度Apollo提出基于离线量子教师的LiDAR候选框精化方案
   images:
