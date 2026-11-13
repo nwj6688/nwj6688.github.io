@@ -4,6 +4,7 @@ master:
     - display: "楚天野"
       school: "北京交通大学"
       gender: "男"
+      admitted: true
       tags: ["211", "双一流高校"]
 
 phd:
@@ -12,4 +13,5 @@ phd:
     - display: "余东起"
       school: "北京交通大学"
       gender: "男"
+      admitted: true
       tags: ["211", "双一流高校"]
