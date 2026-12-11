@@ -46,6 +46,21 @@
   url: https://www.taichu.net/competitionDetail?id=65
   contact: true
 
+- title: 2026极氪（吉利）全球汽车网络安全挑战赛
+  organizer: 吉利控股集团 / 极氪智能科技（Zeekr）
+  description: >-
+    面向全球安全社区开展的智能网联汽车众测实践，依托<strong>真实量产整车</strong>（吉利银河、极氪、领克）开展攻防对抗，覆盖远程攻击、近场攻击、物理接入、芯片拆解等全维度测试，并建立从漏洞发现到披露闭环的完整流程。
+
+    赛制：<strong>线上仿真赛</strong>（车载诊断 UDS/CAN、固件安全启动与差分升级、TSP 车联网、ADAS 多传感器融合、V2X 证书、Plug &amp; Charge 充电授权）+ <strong>线下实车赛</strong>，宁波与新加坡双地同步举办，联动新加坡国际网络安全周。
+
+    规模：17 个国家、150 支战队、逾千名选手参赛，累计攻击测试上亿次。
+
+    赛程：线上仿真赛 9 月 9 日—30 日；线下实车赛先于宁波开赛，新加坡站举行全球巅峰对决；10 月中下旬收官。
+  status: 已截止
+  deadline: 2026-09-30
+  image: /images/competition/geely-2026.svg
+  contact: true
+
 - title: 第二届CCF智能汽车竞赛（CCF IVC 2026）
   organizer: 中国计算机学会（CCF）/ CCF智能汽车分会
   description: >-
