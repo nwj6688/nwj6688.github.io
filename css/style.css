@@ -739,6 +739,10 @@ p { margin: 0 0 var(--spacing-md) 0; }
 .news-image-wrap:only-child {
   grid-column: 1 / -1;
 }
+/* 奇数张（3/5/7…）时最后一张铺满整行居中，避免落单 */
+.news-image-wrap:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 /* 2 张图时纵向堆叠（避免比例不同的图并排裁剪不均） */
 .news-image-wrap:first-child:nth-last-child(2),
 .news-image-wrap:first-child:nth-last-child(2) ~ .news-image-wrap {
@@ -822,10 +826,7 @@ p { margin: 0 0 var(--spacing-md) 0; }
   color: var(--text-secondary);
   line-height: 1.6;
   margin: 2px 0 0 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  white-space: pre-line;
 }
 
 /* 新闻标签 */

@@ -22,7 +22,7 @@ description: THETA Lab 最新动态 — 学术交流、竞赛获奖、项目进�
   <div class="news-card{% unless item.images %} no-image{% endunless %}" data-year="{{ item.date | slice: 0, 4 }}">
     {% if item.images %}
     <div class="news-images">
-      {% for img in item.images limit:4 %}
+      {% for img in item.images limit:8 %}
       <div class="news-image-wrap">
         <a href="{{ img }}" class="news-lightbox">
           <img src="{{ img }}" alt="{{ item.title }}" class="news-thumb" loading="lazy">
